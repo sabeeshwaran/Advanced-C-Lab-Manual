@@ -40,7 +40,8 @@ int main() {
 
 ### Output:
 
-![alt text](img/1.png)
+<img width="663" height="203" alt="1" src="https://github.com/user-attachments/assets/7dbbf90a-96ba-4a3c-8176-95ca13b0828a" />
+
 
 ### Result:
 Thus, the Program is verified successfully. 
@@ -97,7 +98,8 @@ int main() {
 
 ### Output:
 
-![alt text](img/2.png)
+<img width="884" height="316" alt="2" src="https://github.com/user-attachments/assets/8d9614b6-7b9a-423c-80d5-787d3e802740" />
+
 
 ### Result:
 Thus, the  Program is verified successfully
@@ -151,8 +153,8 @@ int main()
 ```
 
 ### Output:
+<img width="1044" height="384" alt="3" src="https://github.com/user-attachments/assets/19ed6fbf-74c5-4c44-913c-ae4db956e962" />
 
-![alt text](img/3.png)
 
 ### Result:
 Thus, the  Program is verified successfully
@@ -215,7 +217,8 @@ int main() {
 
 ### Output:
 
-![alt text](img/4.png)
+<img width="845" height="373" alt="4" src="https://github.com/user-attachments/assets/d5c5b0ee-2b9c-4ef6-aa09-35c0ed2e5120" />
+
 
 ### Result:
 Thus, the  Program is verified successfully
@@ -312,7 +315,8 @@ int main() {
 
 ### Output:
 
-![alt text](img/5.png)
+<img width="848" height="432" alt="5" src="https://github.com/user-attachments/assets/7ca51657-e278-4f3a-9a1a-7719de79237b" />
+
 
 ### Result:
 Thus, the Program is verified successfully
